@@ -1,93 +1,89 @@
+<div align="center">
+
+<h1>🛡️ Security Writeups Hub</h1>
+
+<p>A personal index of my cybersecurity research — vulnerability analysis, CTF writeups, bug bounty notes, and security tooling.</p>
+
+<br>
+
+![Focus](https://img.shields.io/badge/Focus-Web%20Application%20Security-blue?style=flat-square)
+![Platform](https://img.shields.io/badge/Platform-HackerOne-orange?style=flat-square&logo=hackerone)
+[![GitHub](https://img.shields.io/badge/GitHub-Yahyahcini-181717?style=flat-square&logo=github)](https://github.com/Yahyahcini)
+
+</div>
+
+<br>
+
+---
 
 <div align="center">
 
-# Security Writeups Hub
-
-### Web Security Research · Vulnerability Analysis · Bug Bounty
-
-A curated collection of my hands-on cybersecurity research, technical writeups, security lab solutions, and vulnerability analysis.
-
-[![GitHub](https://img.shields.io/badge/GitHub-Yahyahcini-181717?style=flat&logo=github)](https://github.com/Yahyahcini)
+ `Web App Security` &nbsp;·&nbsp; `Auth & Access Control` &nbsp;·&nbsp; `API & GraphQL` &nbsp;·&nbsp; `Business Logic` &nbsp;·&nbsp; `Recon & OSINT`
 
 </div>
 
 ---
 
-## About
+<br>
 
-This repository serves as a central index of my cybersecurity research and technical documentation.
+## 📂 &nbsp;Research Collections
 
-It brings together practical work from security training platforms, CTF challenges, and independent bug bounty research, with a focus on understanding vulnerabilities, analyzing their root causes, and documenting practical exploitation techniques.
+<br>
 
-My primary areas of interest include:
+**🏴 &nbsp;[Hacker101 CTF Writeups](https://github.com/Yahyahcini/hacker101-ctf-writeups)**
 
-- **Web Application Security** — identifying and understanding common and complex web vulnerabilities.
-- **Authentication & Access Control** — IDOR, privilege escalation, authorization flaws, and authentication weaknesses.
-- **API Security** — REST APIs, GraphQL, and insecure API implementations.
-- **Business Logic Vulnerabilities** — analyzing application workflows, trust boundaries, and authorization assumptions.
-- **Security Research** — vulnerability analysis, attack surface discovery, and practical testing methodologies.
+> Step-by-step solutions to HackerOne's Hacker101 CTF challenges — a training ground built around real-world bug bounty vulnerability classes. Each writeup covers the attack approach, the root cause, and what it maps to in live programs.
 
----
+<br>
 
-## Research Collections
+**🧪 &nbsp;[PortSwigger Labs](https://github.com/Yahyahcini/Portswigger-Labs)**
 
-### 01 — CTF & Security Challenges
+> Lab-by-lab walkthrough of PortSwigger Web Security Academy. Covers SQL Injection, XSS, CSRF, SSRF, Auth flaws, Access Control, Business Logic, JWT, OAuth, and more — documented with methodology and exploitation steps for each vulnerability class.
 
-**[Hacker101 CTF Writeups](https://github.com/Yahyahcini/hacker101-ctf-writeups)**
+<br>
 
-Documented solutions and technical analysis of Hacker101 CTF challenges, covering different vulnerability classes and exploitation techniques.
+**📖 &nbsp;[Bug Bounty Playbook](https://github.com/Yahyahcini/BugBountyPlaybook)**
 
-### 02 — Web Security Academy
+> A personal knowledge base built from publicly disclosed reports and independent research. Documents vulnerability patterns, attack techniques, and research methodology across SSRF, IDOR, GraphQL, Auth flaws, and Business Logic — structured for reuse during active hunting.
 
-**[PortSwigger Labs](https://github.com/Yahyahcini/Portswigger-Labs)**
+<br>
 
-Hands-on laboratory writeups based on PortSwigger Web Security Academy, covering practical web application security concepts and exploitation techniques.
+**🗺️ &nbsp;[Pentester Path](https://github.com/Yahyahcini/yahya_pentester_path)**
 
-### 03 — Bug Bounty Research
+> Structured learning notes covering core penetration testing concepts — from enumeration and exploitation to post-exploitation fundamentals. A reference log of my progress through the pentesting discipline.
 
-**[Bug Bounty Playbook](https://github.com/Yahyahcini/BugBountyPlaybook)**
-
-A technical knowledge base documenting vulnerability patterns, research methodologies, attack techniques, and lessons extracted from security research.
-
-Topics include:
-
-- API & GraphQL Security
-- Server-Side Request Forgery (SSRF)
-- Business Logic Vulnerabilities
-- Authentication & Access Control
-- Vulnerability Research Techniques
-
-### 04 — Penetration Testing Notes
-
-**[Pentester Path](https://github.com/Yahyahcini/yahya_pentester_path)**
-
-A collection of technical notes, learning resources, and practical concepts related to penetration testing and cybersecurity.
+<br>
 
 ---
 
-## Security Tools 
+<br>
 
-### Y-Scope — Reconnaissance Framework
+## 🔧 &nbsp;Security Tooling
 
-[![GitHub](https://img.shields.io/badge/Explore_Project-Y--Scope-181717?style=flat&logo=github)](https://github.com/Yahyahcini/yscope-framework)
+<br>
 
-An independent security tooling project developed to streamline and organize reconnaissance workflows during web security assessments.
+**⚡ &nbsp;[Y-Scope — Reconnaissance Framework](https://github.com/Yahyahcini/yscope-framework)**
 
-**Project focus:**
-- Reconnaissance workflow automation
-- Modular architecture
-- Attack surface discovery
-- Organized security assessment workflows
+> A modular Python framework built to support asset discovery and attack-surface mapping during authorized security assessments. Designed around a plug-and-play architecture to keep recon organized and repeatable.
 
-**Repository:** [Yahyahcini/yscope-framework](https://github.com/Yahyahcini/yscope-framework)
+<br>
+
+| &nbsp; | Feature | Description |
+|---|---|---|
+| 🧩 | Modular Architecture | Independent recon modules per task |
+| 🌐 | Attack Surface Discovery | Subdomain, endpoint & asset enumeration |
+| ⚙️ | Workflow Automation | Repeatable, structured assessment pipelines |
+
+<br>
 
 ---
 
+<br>
 
 <div align="center">
 
-**Continuous Learning · Practical Research · Security Engineering**
+*Each repository contains its own detailed documentation and writeups.*
 
-*This repository is an index. Detailed technical documentation is maintained in the individual repositories.*
+**Continuous Learning &nbsp;·&nbsp; Practical Research &nbsp;·&nbsp; Security Engineering**
 
 </div>
