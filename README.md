@@ -1,13 +1,13 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=180&section=header&text=SECURITY%20WRITEUPS%20HUB&fontSize=38&fontColor=E6EDF3&fontAlignY=42&desc=RESEARCH%20%2F%20DOCUMENTATION%20%2F%20TOOLING&descSize=12&descColor=39D98A&descAlignY=65&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=080A0D&height=180&section=header&text=SECURITY%20WRITEUPS%20HUB&fontSize=38&fontColor=E3E7ED&fontAlignY=42&desc=RESEARCH%20%2F%20DOCUMENTATION%20%2F%20TOOLING&descSize=12&descColor=D9364F&descAlignY=65&animation=fadeIn" width="100%" />
 
 <br>
 
-<img src="https://img.shields.io/badge/01-RESEARCH-39D98A?style=flat-square&labelColor=161B22" />
-<img src="https://img.shields.io/badge/02-WRITEUPS-39D98A?style=flat-square&labelColor=161B22" />
-<img src="https://img.shields.io/badge/03-TOOLING-39D98A?style=flat-square&labelColor=161B22" />
+<img src="https://img.shields.io/badge/01-RESEARCH-D9364F?style=flat-square&labelColor=15191F" />
+<img src="https://img.shields.io/badge/02-WRITEUPS-D9364F?style=flat-square&labelColor=15191F" />
+<img src="https://img.shields.io/badge/03-TOOLING-D9364F?style=flat-square&labelColor=15191F" />
 
 <br><br>
 
@@ -19,12 +19,8 @@
 
 <br><br>
 
-<a href="https://github.com/Yahyahcini">
-<img src="https://img.shields.io/badge/GITHUB-YAHYAHCINI-161B22?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.hackerone.com/">
-<img src="https://img.shields.io/badge/HACKERONE-RESEARCH-161B22?style=for-the-badge&logo=hackerone&logoColor=white" />
-</a>
+<img src="https://img.shields.io/badge/GITHUB-YAHYAHCINI-15191F?style=for-the-badge&logo=github&logoColor=E3E7ED" />
+<img src="https://img.shields.io/badge/HACKERONE-RESEARCH-15191F?style=for-the-badge&logo=hackerone&logoColor=E3E7ED" />
 
 </div>
 
@@ -38,21 +34,21 @@
 <tr>
 <td align="center" width="33%">
 <a href="#research-collections">
-<img src="https://img.shields.io/badge/📚-RESEARCH-161B22?style=for-the-badge" />
+<img src="https://img.shields.io/badge/📚-RESEARCH-15191F?style=for-the-badge" />
 <br>
 <sub>Writeups & Knowledge</sub>
 </a>
 </td>
 <td align="center" width="33%">
 <a href="#security-tooling">
-<img src="https://img.shields.io/badge/⚙️-TOOLING-161B22?style=for-the-badge" />
+<img src="https://img.shields.io/badge/⚙️-TOOLING-15191F?style=for-the-badge" />
 <br>
 <sub>Tools & Frameworks</sub>
 </a>
 </td>
 <td align="center" width="33%">
 <a href="https://github.com/Yahyahcini">
-<img src="https://img.shields.io/badge/⌘-PROFILE-161B22?style=for-the-badge" />
+<img src="https://img.shields.io/badge/⌘-PROFILE-15191F?style=for-the-badge" />
 <br>
 <sub>GitHub Profile</sub>
 </a>
@@ -66,7 +62,7 @@
 
 <a name="research-collections"></a>
 
-## <img src="https://img.shields.io/badge/01-RESEARCH-39D98A?style=flat-square&labelColor=161B22" /> Research Collections
+## <img src="https://img.shields.io/badge/01-RESEARCH-D9364F?style=flat-square&labelColor=15191F" /> Research Collections
 
 <sub>DOCUMENTED KNOWLEDGE · PRACTICAL EXPLOITATION · SECURITY METHODOLOGY</sub>
 
@@ -78,12 +74,12 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/01-CTF%20RESEARCH-161B22?style=for-the-badge&logo=hackerone&logoColor=white" />
+<img src="https://img.shields.io/badge/01-CTF%20RESEARCH-15191F?style=for-the-badge&logo=hackerone&logoColor=white" />
 
-<h3>🏴 Hacker101 CTF Writeups</h3>
+<h3>Hacker101 CTF Writeups</h3>
 
 <img src="https://img.shields.io/badge/HACKERONE-494649?style=flat-square&logo=hackerone&logoColor=white" />
-<img src="https://img.shields.io/badge/CTF-WRITEUPS-39D98A?style=flat-square&labelColor=161B22" />
+<img src="https://img.shields.io/badge/CTF-WRITEUPS-D9364F?style=flat-square&labelColor=15191F" />
 
 </div>
 
@@ -93,23 +89,22 @@ Step-by-step solutions to HackerOne's Hacker101 CTF challenges — a training gr
 
 <div align="center">
 
-<a href="https://github.com/Yahyahcini/hacker101-ctf-writeups">
-<img src="https://img.shields.io/badge/EXPLORE%20REPOSITORY-39D98A?style=for-the-badge&logo=github&logoColor=black" />
-</a>
+<a href="https://github.com/Yahyahcini/hacker101-ctf-writeups">**Explore Repository →**</a>
 
 </div>
 
 </td>
+
 <td width="50%" valign="top">
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/02-WEB%20SECURITY%20LABS-161B22?style=for-the-badge&logo=portswigger&logoColor=white" />
+<img src="https://img.shields.io/badge/02-WEB%20SECURITY%20LABS-15191F?style=for-the-badge&logo=portswigger&logoColor=white" />
 
-<h3>🧪 PortSwigger Labs</h3>
+<h3>PortSwigger Labs</h3>
 
 <img src="https://img.shields.io/badge/PORTSWIGGER-FF6633?style=flat-square&logo=portswigger&logoColor=white" />
-<img src="https://img.shields.io/badge/ACADEMY-LABS-39D98A?style=flat-square&labelColor=161B22" />
+<img src="https://img.shields.io/badge/ACADEMY-LABS-D9364F?style=flat-square&labelColor=15191F" />
 
 </div>
 
@@ -119,9 +114,7 @@ Lab-by-lab walkthrough of PortSwigger Web Security Academy. Covers SQL Injection
 
 <div align="center">
 
-<a href="https://github.com/Yahyahcini/Portswigger-Labs">
-<img src="https://img.shields.io/badge/EXPLORE%20REPOSITORY-39D98A?style=for-the-badge&logo=github&logoColor=black" />
-</a>
+<a href="https://github.com/Yahyahcini/Portswigger-Labs">**Explore Repository →**</a>
 
 </div>
 
@@ -133,12 +126,12 @@ Lab-by-lab walkthrough of PortSwigger Web Security Academy. Covers SQL Injection
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/03-KNOWLEDGE%20BASE-161B22?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/03-KNOWLEDGE%20BASE-15191F?style=for-the-badge&logo=github&logoColor=white" />
 
-<h3>📖 Bug Bounty Playbook</h3>
+<h3>Bug Bounty Playbook</h3>
 
-<img src="https://img.shields.io/badge/BUG%20BOUNTY-0F766E?style=flat-square&logo=hackthebox&logoColor=white" />
-<img src="https://img.shields.io/badge/RESEARCH-NOTES-39D98A?style=flat-square&labelColor=161B22" />
+<img src="https://img.shields.io/badge/BUG%20BOUNTY-505967?style=flat-square&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/RESEARCH-NOTES-D9364F?style=flat-square&labelColor=15191F" />
 
 </div>
 
@@ -148,23 +141,22 @@ A personal knowledge base built from publicly disclosed reports and independent 
 
 <div align="center">
 
-<a href="https://github.com/Yahyahcini/BugBountyPlaybook">
-<img src="https://img.shields.io/badge/EXPLORE%20REPOSITORY-39D98A?style=for-the-badge&logo=github&logoColor=black" />
-</a>
+<a href="https://github.com/Yahyahcini/BugBountyPlaybook">**Explore Repository →**</a>
 
 </div>
 
 </td>
+
 <td width="50%" valign="top">
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/04-LEARNING%20ROADMAP-161B22?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/04-LEARNING%20ROADMAP-15191F?style=for-the-badge&logo=github&logoColor=white" />
 
-<h3>🗺️ Pentester Path</h3>
+<h3>Pentester Path</h3>
 
-<img src="https://img.shields.io/badge/PENETRATION%20TESTING-475569?style=flat-square&logo=kalilinux&logoColor=white" />
-<img src="https://img.shields.io/badge/LEARNING-NOTES-39D98A?style=flat-square&labelColor=161B22" />
+<img src="https://img.shields.io/badge/PENETRATION%20TESTING-505967?style=flat-square&logo=kalilinux&logoColor=white" />
+<img src="https://img.shields.io/badge/LEARNING-NOTES-D9364F?style=flat-square&labelColor=15191F" />
 
 </div>
 
@@ -174,9 +166,7 @@ Structured learning notes covering core penetration testing concepts — from en
 
 <div align="center">
 
-<a href="https://github.com/Yahyahcini/yahya_pentester_path">
-<img src="https://img.shields.io/badge/EXPLORE%20REPOSITORY-39D98A?style=for-the-badge&logo=github&logoColor=black" />
-</a>
+<a href="https://github.com/Yahyahcini/yahya_pentester_path">**Explore Repository →**</a>
 
 </div>
 
@@ -188,7 +178,7 @@ Structured learning notes covering core penetration testing concepts — from en
 
 <a name="security-tooling"></a>
 
-## <img src="https://img.shields.io/badge/02-TOOLING-39D98A?style=flat-square&labelColor=161B22" /> Security Tooling
+## <img src="https://img.shields.io/badge/02-TOOLING-D9364F?style=flat-square&labelColor=15191F" /> Security Tooling
 
 <sub>DEVELOPMENT · AUTOMATION · ATTACK SURFACE DISCOVERY</sub>
 
@@ -200,15 +190,15 @@ Structured learning notes covering core penetration testing concepts — from en
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/01-RECONNAISSANCE%20FRAMEWORK-161B22?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/01-RECONNAISSANCE%20FRAMEWORK-15191F?style=for-the-badge&logo=python&logoColor=white" />
 
-<h2>⚡ Y-Scope</h2>
+<h2>Y-Scope</h2>
 
 **Modular Reconnaissance Framework**
 
 <img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/RECON-FRAMEWORK-39D98A?style=flat-square&labelColor=161B22" />
-<img src="https://img.shields.io/badge/OPEN%20SOURCE-2EA44F?style=flat-square&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/RECON-FRAMEWORK-D9364F?style=flat-square&labelColor=15191F" />
+<img src="https://img.shields.io/badge/OPEN%20SOURCE-505967?style=flat-square&logo=github&logoColor=white" />
 
 </div>
 
@@ -228,9 +218,7 @@ A modular Python framework built to support asset discovery and attack-surface m
 
 <div align="center">
 
-<a href="https://github.com/Yahyahcini/yscope-framework">
-<img src="https://img.shields.io/badge/VIEW%20Y--SCOPE%20ON%20GITHUB-39D98A?style=for-the-badge&logo=github&logoColor=black" />
-</a>
+<a href="https://github.com/Yahyahcini/yscope-framework">**View Y-Scope on GitHub →**</a>
 
 </div>
 
@@ -242,7 +230,7 @@ A modular Python framework built to support asset discovery and attack-surface m
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=3" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=080A0D&height=3" width="100%" />
 
 <br>
 
@@ -256,6 +244,6 @@ A modular Python framework built to support asset discovery and attack-surface m
 
 <br>
 
-<img src="https://img.shields.io/badge/BUILT%20FOR-SECURITY%20RESEARCH-161B22?style=flat-square&labelColor=39D98A" />
+<img src="https://img.shields.io/badge/BUILT%20FOR-SECURITY%20RESEARCH-15191F?style=flat-square&labelColor=D9364F" />
 
 </div>
